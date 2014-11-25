@@ -1,5 +1,3 @@
-# Pushing changes via ssh instead of https
-
 The default method of pushing changes is via https and this requires you entering your username and password every time you push. If you do not want to keep entering your username and password, you can push changes via ssh instead. 
 
 First, set-up your ssh keys and access to git via them. Follow the instructions on https://help.github.com/articles/generating-ssh-keys/ to generate your keys, and set it up so that you can talk to github via the keys.
