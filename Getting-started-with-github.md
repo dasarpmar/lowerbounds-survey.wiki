@@ -1,14 +1,4 @@
-Welcome to the lowerbounds-survey wiki!
-
-# Getting started with github
-
 There are several tutorials for github that you can find online, but I am going to tailor this specifically towards contributing to this survey. 
-
-## Setting up ssh keys
-
-Follow the instructions on https://help.github.com/articles/generating-ssh-keys/ to generate your keys, and set it up so that you can talk to github via the keys.  
-
-Whether you work in Windows or Linux, you normally run your git commands via a terminal. (I recall even for Windows, you do this on `Git Bash'. All the commands that are there in the above link could be done that.)
 
 ## Contributing to the repository
 
@@ -72,11 +62,10 @@ Now your local copy on your computer has the changes you just made. Whenever you
 
     $ git push
 
-It would probably ask you for your github username and password, but you need to enter that just once. You can now see the change added in your github home. 
+It would probably ask you for your github username and password. You can now see the change added in your github home. It even tells you that your fork is ahead of the main repository by one commit. 
 
-![After a push](http://i.imgur.com/PZiBVmf.png?1)
+** Note: ** If you do not like entering your username and password every time you make a push, you could either ask git to remember it for a small period of time using (https://help.github.com/articles/caching-your-github-password-in-git/). A better way (IMO) is using ssh instead of https to push (https://github.com/dasarpmar/lowerbounds-survey/wiki/Using-ssh-keys-to-push-changes)
 
-It even tells you that your fork is ahead of the main repository by one commit. 
 
 ### Submitting your changes to me
 
