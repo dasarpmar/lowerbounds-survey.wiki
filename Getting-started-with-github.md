@@ -88,6 +88,52 @@ Click on the 'pull request' link and on 'Create pull request' on the resulting p
 
 Once you submit your pull request, I will get a notification that you have made these changes on your fork. After reviewing your change, I can update my repository with these changes. If I have any other queries, I shall contact you for clarifications etc. Once I accept the pull request, you would get notified too. 
 
-### When the main repository gets other changes
+### Keeping your repository in sync
 
-TODO
+As you keep making changes to your local fork, other people might make changes to the main repository too. So it is important that you keep your local fork also updated with these other changes. Let us fix some notation. The copy of the folder on your computer will be called **local copy**. The fork of the main repository that you have on github.com will be called **origin**. The main repository will be called **upstream**. Normally, when you do a `git clone` from a repository, git automatically assigns that repository as *origin*. Let us first let your *local copy* know what *upstream* is. 
+
+    $ git remote add upstream https://github.com/dasarpmar/lowerbounds-survey.git
+
+Now git knows that this is your upstream mirror. You can check that using `git remotes -v` to list all the remote repositories that your local copy is aware of. To get all the changes from the *upstream*, run
+
+    $ git fetch upstream
+
+This will put the upstream's master branch changes on new branches on your local copy such as `upstream/master` etc. You could take compare your master branch with the upstream's master branch via
+
+    $ git diff master upstream/master
+
+If you want to add all changes on the upstream master branch to your master, you do that via the `git merge` command. 
+
+    $ git merge upstream/master
+
+If you haven't made any changes to your master during the time the upstream got updated, git would merge without any issues. However, if you have made changes in the meanwhile during which upstream also got updated, git may not know how to really merge these two changes. This is called a *merge conflict* and git will ask you to resolve it yourself. 
+
+Here is an example. Let us say that our contributor made a change to the readme to add a link to this wiki. Meanwhile, the upstream mirror also had a change to the readme (I changed it to give a link to the wiki too, but the sentence used there was different). Now our contributor ran a `git merge` on his local copy and this is what he got:
+
+    $ git merge upstream/master
+    Auto-merging README.md
+    CONFLICT (content): Merge conflict in README.md
+    Automatic merge failed; fix conflicts and then commit the result.
+
+On opening README.md, the contributor sees that git has even marked the points where git is not sure of which change to keep. 
+
+    ...
+    <<<<<<< HEAD
+    Here is a link to the wiki: https://github.com/dasarpmar/lowerbounds-survey/wiki/Getting-started-with-github
+    =======
+    For people who are not familiar with using git or github, the wiki (https://github.com/dasarpmar/lowerbounds-survey/wiki/Getting-started-with-github) should be of some help. I shall also keep updating this to assist potential contributors.
+    
+    >>>>>>> upstream/master
+    ...
+
+The contributor can now decide which change he wants to keep, and change the file accordingly. Once he is done, he can do a `git commit` as usual to finish his merge. 
+
+    $ git add .
+    $ git commit -m "Made changes to README.md and resolved resulting conflict."
+
+You can now push all your changes to origin too. 
+
+    $ git push
+
+Again, if this is different from upstream and you feel this is better, you can go ahead and issue another pull request to me. 
+
