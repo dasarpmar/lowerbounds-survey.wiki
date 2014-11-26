@@ -1,3 +1,6 @@
 Welcome to the lowerbounds-survey wiki!
 
-There is nothing here for now, but if you are looking for the git tutorial for this repo you can find a link on the right hand side.
+The wiki currently only contains some basic information about using github for beginners. 
+ * [Getting started with github](https://github.com/dasarpmar/lowerbounds-survey/wiki/Getting-started-with-github)
+ * [Using branches](https://github.com/dasarpmar/lowerbounds-survey/wiki/Branches)
+ * [Setting up ssh-keys for git](https://github.com/dasarpmar/lowerbounds-survey/wiki/Using-ssh-keys-to-push-changes)
