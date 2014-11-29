@@ -16,7 +16,7 @@ Let us say you are up to date with the commit `e94caba`. But suppose you want to
 
 Now the main.tex in your current directory is what it was at state `4e5e5dc`. Note that it is not that your state changed. You are still on state `e94caba` except that this file has been modified (to one of its previous versions). So if you wish to go back to the earlier change and start making changes from that state on, a better thing to do is create a branch on that stage. 
 
-   $ git checkout -b inspectVSBR 4e5e5dc
+    $ git checkout -b inspectVSBR 4e5e5dc
 
 This would create a new branch called inspectVSBR that is a copy of `4e5e5dc` and move you to that branch. Now you are truly in that old state (this branch will not have any of the commits that came after `4e5e5dc`). You can make whatever modifications you want to make, and then maybe merge with master eventually. 
 
