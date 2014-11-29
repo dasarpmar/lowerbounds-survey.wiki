@@ -14,7 +14,7 @@ Let us say you are up to date with the commit `e94caba`. But suppose you want to
 
     $ git checkout 4e5e5dc main.tex
 
-Now the main.tex in your current directory is what it was at state `4e5e5dc`. Note that it is not that your state changed. You are still on state `e94caba` except that this file has been modified (to one of its previous versions). So if you wish to go back to the earlier change and start making changes from that state on, a better thing to do is create a branch on that stage. 
+Now the main.tex in your current directory is what it was at state `4e5e5dc`. Note that it is not that your state changed. You are still on state `e94caba` except that this file has been modified (to one of its previous versions). So if you wish to go back to the earlier state and start making changes from that state on, a better thing to do is create a branch on that state. 
 
     $ git checkout -b inspectVSBR 4e5e5dc
 
