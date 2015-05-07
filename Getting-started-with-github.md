@@ -1,5 +1,7 @@
 There are several tutorials for github that you can find online, but I am going to tailor this specifically towards contributing to this survey. 
 
+If you have never used `git` before, I would suggest you first install `git`, [add your ssh key](https://github.com/dasarpmar/lowerbounds-survey/wiki/Using-ssh-keys-to-push-changes) and go over [this tutorial](https://bitbucket.org/dasarpmar/tutorial) I wrote a while back. 
+
 ## Contributing to the repository
 
 ### Creating a fork
